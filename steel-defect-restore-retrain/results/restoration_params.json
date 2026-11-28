@@ -1,0 +1,134 @@
+{
+ "noise_s8": {
+  "identity": {},
+  "gauss": {
+   "sigma": 0.5
+  },
+  "bilateral": {
+   "sc": 20,
+   "ss": 2
+  },
+  "nlm": {
+   "h": 8
+  },
+  "lms": {
+   "k": 7
+  }
+ },
+ "noise_s16": {
+  "identity": {},
+  "gauss": {
+   "sigma": 0.8
+  },
+  "bilateral": {
+   "sc": 40,
+   "ss": 2
+  },
+  "nlm": {
+   "h": 15
+  },
+  "lms": {
+   "k": 7
+  }
+ },
+ "noise_s32": {
+  "identity": {},
+  "gauss": {
+   "sigma": 1.5
+  },
+  "bilateral": {
+   "sc": 120,
+   "ss": 2
+  },
+  "nlm": {
+   "h": 25
+  },
+  "lms": {
+   "k": 9
+  }
+ },
+ "illum_a095": {
+  "identity": {},
+  "norm": {},
+  "flatfield": {
+   "sigma": 40
+  },
+  "homomorphic": {
+   "gl": 0.7,
+   "gh": 1.0,
+   "d0": 3
+  },
+  "clahe": {
+   "clip": 2.0,
+   "tiles": 8
+  }
+ },
+ "shadow": {
+  "identity": {},
+  "norm": {},
+  "flatfield": {
+   "sigma": 40
+  },
+  "homomorphic": {
+   "gl": 0.5,
+   "gh": 1.0,
+   "d0": 3
+  },
+  "clahe": {
+   "clip": 6.0,
+   "tiles": 2
+  }
+ },
+ "gain_0.3": {
+  "identity": {},
+  "norm": {},
+  "flatfield": {
+   "sigma": 90
+  },
+  "homomorphic": {
+   "gl": 0.7,
+   "gh": 1.0,
+   "d0": 20
+  },
+  "clahe": {
+   "clip": 1.0,
+   "tiles": 2
+  }
+ },
+ "comb_shadow_s8": {
+  "identity": {},
+  "enh_only": {
+   "enhancer": "clahe",
+   "clip": 6.0,
+   "tiles": 2
+  },
+  "nlm_only": {
+   "h": 4
+  },
+  "den>enh": {
+   "h": 6,
+   "enhancer": "clahe"
+  },
+  "enh>den": {
+   "h": 30,
+   "enhancer": "clahe"
+  }
+ },
+ "comb_gain03_s4": {
+  "identity": {},
+  "enh_only": {
+   "enhancer": "norm"
+  },
+  "nlm_only": {
+   "h": 4
+  },
+  "den>enh": {
+   "h": 4,
+   "enhancer": "norm"
+  },
+  "enh>den": {
+   "h": 25,
+   "enhancer": "norm"
+  }
+ }
+}

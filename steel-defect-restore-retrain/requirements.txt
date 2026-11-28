@@ -1,0 +1,15 @@
+# The notebooks were run on Kaggle (GPU notebook, November 2026) with the versions
+# that Kaggle provided at the time. Versions are left unpinned on purpose.
+# Run the last cell of notebooks/05_classification_experiments.ipynb to record
+# the exact versions of your own environment.
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+opencv-python-headless
+matplotlib
+pillow
+torch
+torchvision
+jupyter
